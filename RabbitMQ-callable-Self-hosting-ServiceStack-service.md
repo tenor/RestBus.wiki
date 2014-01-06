@@ -66,7 +66,7 @@ This code example is a modification of the [ServiceStack self-hosting example](h
 	        Console.WriteLine("AppHost Created at {0}, listening on {1}",
 	            DateTime.Now, listeningOn);
 	
-	        //*** Set up RestBus subscriber **//
+	        //*** Start RestBus subscriber/host **//
 	
 	        var amqpUrl = "amqp:localhost:5672"; //AMQP URL for RabbitMQ installation
 	        var serviceName = "madagascar"; //Uniquely identifies this service
