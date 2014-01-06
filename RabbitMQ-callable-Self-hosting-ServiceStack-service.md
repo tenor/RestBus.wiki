@@ -61,7 +61,7 @@ This code example is a modification of the [ServiceStack self-hosting example](h
 	        var listeningOn = args.Length == 0 ? "http://*:1337/" : args[0];
 	        var appHost = new AppHost();
 	        appHost.Init();
-	        //appHost.Start(listeningOn); //Uncommenting this line will also enable this service to receive requests via HTTP
+	        //appHost.Start(listeningOn); //Uncommenting this line will enable this service to also receive requests via HTTP
 	
 	        Console.WriteLine("AppHost Created at {0}, listening on {1}",
 	            DateTime.Now, listeningOn);
