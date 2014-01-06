@@ -1,10 +1,9 @@
-
 Calling a self hosted service stack service through RabbitMQ using the RestBus library is easy.
 
 Create a new Console Application, which will serve as the service and install the RestBus.RabbitMQ and RestBus.ServiceStack NuGet packages.
 
     PM> Install-Package RestBus.RabbitMQ -Pre
-	PM> Install-Package RestBus.ServiceStack -Pre
+    PM> Install-Package RestBus.ServiceStack -Pre
 
 
 ### Create the ServiceStack self hosting service and add RestBus.RabbitMQ subscriber start up code
@@ -12,7 +11,7 @@ Create a new Console Application, which will serve as the service and install th
 This code example is a modification of the [ServiceStack self-hosting example](https://github.com/ServiceStackV3/ServiceStackV3/wiki/Self-hosting) 
 
 - You need an installation of [RabbitMQ](http://www.rabbitmq.com/) to run the code sample.
-- Note that *madagascar* is the unique name of the service for this example.
+- Note that *madagascar* is the unique name of the service in this example.
 
 ```csharp
 	using RestBus.RabbitMQ;
