@@ -49,5 +49,6 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 	}
 ```
 
+  
 
 Complete examples of RabbitMQ RestBus clients in <a href='https://github.com/tenor/RestBus.Examples/tree/master/src/RabbitMQ/Clients'>console and web applications</a> are available at the <a href='https://github.com/tenor/RestBus.Examples'>RestBus.Examples</a> repo.
