@@ -84,5 +84,4 @@ This code example is a modification of the [ServiceStack self-hosting example](h
 ```
 
 ### Create a client to call the service via RabbitMQ ###
-
 See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-RabbitMQ-RestBus-Service' target='_blank'>Calling a RabbitMQ RestBus Service</a>
