@@ -6,7 +6,7 @@ Create a new Console Application, which will serve as the service and install th
     PM> Install-Package RestBus.ServiceStack -Pre
 
 
-### Create the ServiceStack self hosting service and add RestBus.RabbitMQ subscriber start up code
+### Create the ServiceStack self hosting service and add RestBus.RabbitMQ host start up code
 
 This code example is a modification of the [ServiceStack self-hosting example](https://github.com/ServiceStackV3/ServiceStackV3/wiki/Self-hosting) 
 
@@ -85,44 +85,4 @@ This code example is a modification of the [ServiceStack self-hosting example](h
 
 ### Create a client to call the service via RabbitMQ ###
 
-Create a new Console Application and install the RestBus.RabbitMQ NuGet package.
-
-    PM> Install-Package RestBus.RabbitMQ -Pre
-
-Call the service with the following code example
-
-```csharp
-	using RestBus.RabbitMQ;
-	using RestBus.RabbitMQ.Client;
-	using System;
-	
-	class Program
-	{
-	    static void Main(string[] args)
-	    {
-	
-	        var amqpUrl = "amqp:localhost:5672"; //AMQP URL for RabbitMQ installation
-	        var serviceName = "madagascar"; //The unique identifier for the target service
-	
-	        var msgMapper = new BasicMessageMapper(amqpUrl, serviceName);
-	
-	        RestBusClient client = new RestBusClient(msgMapper);
-	
-	        RequestOptions requestOptions = null;
-	        /* 
-	         * //Uncomment this section to get a response in JSON format
-	         * 
-	        requestOptions = new RequestOptions();
-	        requestOptions.Headers.Add("Accept", "application/json");
-	         */
-	
-	        //Send Request
-	        var response = client.GetAsync("/hello/random", requestOptions).Result;
-	
-	        //Display reponse;
-	        Console.WriteLine(response.StatusCode);
-	        Console.WriteLine(response.Content.ReadAsStringAsync().Result);
-	
-	    }
-	}
-```
+See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-RabbitMQ-RestBus-Service' target='_blank'>Calling a RabbitMQ RestBus Service</a>
