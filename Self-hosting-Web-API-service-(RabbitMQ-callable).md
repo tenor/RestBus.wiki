@@ -1,6 +1,6 @@
 Follow these steps to call a self hosted Web API service through RabbitMQ using the RestBus library.
 
-Create a new Console application, which will serve as the service and install the Microsoft.AspNet.WebApi.OwinSelfHost, RestBus.RabbitMQ and RestBus.WebApi Nuget packages.
+Create a new Console application, which will serve as the service and install the Microsoft.AspNet.WebApi.OwinSelfHost, RestBus.RabbitMQ and RestBus.WebApi NuGet packages.
 
 ```
 PM> Install-Package Microsoft.AspNet.WebApi.OwinSelfHost
