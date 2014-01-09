@@ -19,7 +19,6 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 	{
 	    static void Main(string[] args)
 	    {
-	
 	        var amqpUrl = "amqp:localhost:5672"; //AMQP URL for RabbitMQ installation
 	        var serviceName = "madagascar"; //The unique identifier for the target service
 	
@@ -36,8 +35,8 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 	         */
 	
 	        //Send Request
-                var uri = "/api/values"; //Substitute "hello/random" for the ServiceStack example
-                var response = client.GetAsync(uri, requestOptions).Result;
+	        var uri = "/api/values"; //Substitute "hello/random" for the ServiceStack example
+	        var response = client.GetAsync(uri, requestOptions).Result;
 	
 	        //Display response
 	        Console.WriteLine(response.StatusCode);
