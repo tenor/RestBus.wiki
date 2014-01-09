@@ -35,7 +35,7 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 	         */
 	
 	        //Send Request
-	        var uri = "/api/values"; //Substitute "hello/random" for the ServiceStack example
+	        var uri = "api/values"; //Substitute "hello/random" for the ServiceStack example
 	        var response = client.GetAsync(uri, requestOptions).Result;
 	
 	        //Display response
