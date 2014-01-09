@@ -6,9 +6,9 @@ Create a new Console Application, which will serve as the service and install th
     PM> Install-Package RestBus.ServiceStack -Pre
 
 
-### Create the ServiceStack self hosting service and add RestBus.RabbitMQ host start up code
+### Create the ServiceStack self hosting service and add RestBus hosting code
 
-This code example is a modification of the [ServiceStack self-hosting example](https://github.com/ServiceStackV3/ServiceStackV3/wiki/Self-hosting) 
+This code example is a modification of the <a href='https://github.com/ServiceStackV3/ServiceStackV3/wiki/Self-hosting' target='_blank'>ServiceStack self-hosting example</a> 
 
 - You need an installation of [RabbitMQ](http://www.rabbitmq.com/) to run the code sample.
 - Note that *madagascar* is the unique name of the service in this example.
@@ -83,5 +83,5 @@ This code example is a modification of the [ServiceStack self-hosting example](h
 	}
 ```
 
-### Create a client to call the service via RabbitMQ ###
+### Make a request to the service ###
 See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-RabbitMQ-RestBus-Service' target='_blank'>Calling a RabbitMQ RestBus Service</a>
