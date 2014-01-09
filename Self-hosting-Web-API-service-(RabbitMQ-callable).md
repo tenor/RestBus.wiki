@@ -8,7 +8,7 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 PM> Install-Package RestBus.WebApi -Pre
 ```
 
-### Create the Web API self hosting service and add RestBus host start up code
+### Create the Web API self hosting service and add RestBus hosting code
 
 This code example is a modification of the <a href='http://www.asp.net/web-api/overview/hosting-aspnet-web-api/use-owin-to-self-host-web-api' target='_blank'>Use OWIN to Self-Host ASP.NET Web API tutorial</a> 
 
