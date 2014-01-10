@@ -68,7 +68,7 @@ This code example is a modification of the <a href='https://github.com/ServiceSt
 	
 	        //*** Start RestBus subscriber/host **//
 	
-	        var amqpUrl = "amqp:localhost:5672"; //AMQP URL for RabbitMQ installation
+	        var amqpUrl = "amqp:localhost:5672"; //AMQP URI for RabbitMQ server
 	        var serviceName = "madagascar"; //Uniquely identifies this service
 	
 	        var msgMapper = new BasicMessageMapper(amqpUrl, serviceName);
