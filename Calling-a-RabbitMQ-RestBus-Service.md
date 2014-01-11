@@ -37,6 +37,7 @@ PM> Install-Package RestBus.RabbitMQ -Pre
 	        //Send Request
 	        var uri = "api/values"; //Substitute "hello/random" for the ServiceStack example
 	        var response = client.GetAsync(uri, requestOptions).Result;
+	        //NOTE: Use 'var response = await client.GetAsync(uri, requestOptions);' in your code
 	
 	        //Display response
 	        Console.WriteLine(response.StatusCode);
