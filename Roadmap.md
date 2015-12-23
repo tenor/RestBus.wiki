@@ -1,0 +1,12 @@
+- [x] ServiceStack framework
+- [x] Web API 2 framework
+- [ ] ASP.NET 5 framework
+- [ ] Unit tests
+- [ ] RabbitMQ durable queues
+- [ ] RabbitMQ publisher confirms
+- [ ] Multi-server connections
+- [ ] Cancellation token support
+- [ ] Logging
+- [ ] Azure Service Bus broker
+- [ ] Pooled memory streams
+- [ ] ZeroMQ broker
