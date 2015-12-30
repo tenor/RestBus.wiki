@@ -12,4 +12,4 @@
 - [ ] Pooled memory streams
 - [ ] Nancy framework
 - [ ] ZeroMQ broker
-- [ ] [NATS](http://nats.io/) broker
+- [ ] [NATS](https://github.com/nats-io/gnatsd) broker
