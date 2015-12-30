@@ -1,12 +1,15 @@
 - [x] ServiceStack framework
 - [x] Web API 2 framework
-- [ ] ASP.NET 5 framework
+- [x] ASP.NET 5 framework
+- [x] RabbitMQ persistent messaging/queues
 - [ ] Unit tests
-- [ ] RabbitMQ durable queues
 - [ ] RabbitMQ publisher confirms
-- [ ] Multi-server connections
+- [ ] Multi-server connections for RabbitMQ
 - [ ] Cancellation token support
+- [ ] Throttling
 - [ ] Logging
 - [ ] Azure Service Bus broker
 - [ ] Pooled memory streams
+- [ ] Nancy framework
 - [ ] ZeroMQ broker
+- [ ] [NATS](http://nats.io/) broker
