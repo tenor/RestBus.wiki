@@ -5,9 +5,10 @@
 - [ ] Unit tests
 - [ ] RabbitMQ publisher confirms
 - [ ] Multi-server connections for RabbitMQ
+- [ ] Fanout/Topics/Headers exchanges for RabbitMQ
 - [ ] Cancellation token support
-- [ ] Throttling
 - [ ] Logging
+- [ ] Throttling
 - [ ] Azure Service Bus broker
 - [ ] Pooled memory streams
 - [ ] Nancy framework
