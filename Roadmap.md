@@ -5,7 +5,7 @@
 - [ ] Unit tests
 - [ ] RabbitMQ publisher confirms
 - [ ] Multi-server connections for RabbitMQ
-- [ ] Fanout/Topics/Headers exchanges for RabbitMQ
+- [ ] Topics/Headers/Fanout/Direct "fanout" exchanges for RabbitMQ
 - [ ] Cancellation token support
 - [ ] Logging
 - [ ] Throttling
