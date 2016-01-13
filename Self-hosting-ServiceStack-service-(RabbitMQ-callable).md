@@ -11,7 +11,7 @@ Create a new Console Application, which will serve as the service and install th
 This code example is a modification of the <a href='https://github.com/ServiceStackV3/ServiceStackV3/wiki/Self-hosting' target='_blank'>ServiceStack self-hosting example</a> 
 
 - You need an installation of [RabbitMQ](http://www.rabbitmq.com/) to run the code sample.
-- Note that *madagascar* is the unique name of the service in this example.
+- Note that *samba* is the unique name of the service in this example.
 
 ```csharp
 	using RestBus.RabbitMQ;
@@ -68,8 +68,8 @@ This code example is a modification of the <a href='https://github.com/ServiceSt
 	
 	        //*** Start RestBus subscriber/host **//
 	
-	        var amqpUrl = "amqp:localhost:5672"; //AMQP URI for RabbitMQ server
-	        var serviceName = "madagascar"; //Uniquely identifies this service
+	        var amqpUrl = "amqp://localhost:5672"; //AMQP URI for RabbitMQ server
+	        var serviceName = "samba"; //Uniquely identifies this service
 	
 	        var msgMapper = new BasicMessageMapper(amqpUrl, serviceName);
 	        var subscriber = new RestBusSubscriber(msgMapper);

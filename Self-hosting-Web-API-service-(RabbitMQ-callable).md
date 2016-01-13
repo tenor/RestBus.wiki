@@ -13,7 +13,7 @@ PM> Install-Package RestBus.WebApi -Pre
 This code example is a modification of the <a href='http://www.asp.net/web-api/overview/hosting-aspnet-web-api/use-owin-to-self-host-web-api' target='_blank'>Use OWIN to Self-Host ASP.NET Web API tutorial</a> 
 
 - You need an installation of [RabbitMQ](http://www.rabbitmq.com/) to run the code sample.
-- Note that *madagascar* is the unique name of the service in this example.
+- Note that *samba* is the unique name of the service in this example.
 
 ```csharp
 using Microsoft.Owin.Hosting;
@@ -40,8 +40,8 @@ class Program
         {
             //Start RestBus Subscriber/host
 
-            var amqpUrl = "amqp:localhost:5672"; //AMQP URI for RabbitMQ server
-            var serviceName = "madagascar"; //Uniquely identifies this service
+            var amqpUrl = "amqp://localhost:5672"; //AMQP URI for RabbitMQ server
+            var serviceName = "samba"; //Uniquely identifies this service
 
             var msgMapper = new BasicMessageMapper(amqpUrl, serviceName);
             var subscriber = new RestBusSubscriber(msgMapper);

@@ -13,8 +13,8 @@ PM> Install-Package RestBus.ServiceStack -Pre
 
 RestBusHost restbusHost = null; //Make this a field in the class
 
-var amqpUrl = "amqp:localhost:5672"; //AMQP URI for RabbitMQ server
-var serviceName = "madagascar"; //Uniquely identifies this service
+var amqpUrl = "amqp://localhost:5672"; //AMQP URI for RabbitMQ server
+var serviceName = "samba"; //Uniquely identifies this service
 
 var msgMapper = new BasicMessageMapper(amqpUrl, serviceName);
 var subscriber = new RestBusSubscriber(msgMapper);
