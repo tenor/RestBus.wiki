@@ -1,5 +1,3 @@
-RestBus aims to make <a href="https://en.wikipedia.org/wiki/Message-oriented_middleware" target="_blank">Message Oriented Middleware</a> extremely easy to use in the most common scenarios. 
-
 RestBus is:
 
 ### Service Oriented
@@ -11,6 +9,11 @@ Some benefits of having service endpoints in a web framework are:
 * You can easily adhere to web service architectural styles such as <a href="https://en.wikipedia.org/wiki/Representational_state_transfer" target="_blank">REST</a>.
 * You can still consume your endpoints over HTTP or you can turn off the HTTP interface if you desire.
 * You don't need to re-invent service constructs that already exist in HTTP, such as HTTP headers or verbs.
-* You can plug in the bells and whistles provided by your web framework such as authentication, razor views, session, middleware, routing etc.
+* You can plug in the bells and whistles provided by the web framework such as authentication, razor views, session, middleware, routing etc.  
 
- 
+### Easy to Use
+
+RestBus aims to make <a href="https://en.wikipedia.org/wiki/Message-oriented_middleware" target="_blank">Message Oriented Middleware</a> extremely easy to use in the most common scenarios.  
+If you can develop web applications with Web API, ServiceStack or ASP.Net 5 and you are comfortable with <a href="https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx" target="_blank">.Net's HttpClient</a>, then you can call your endpoints over RabbitMQ.
+
+There's nothing more to do or configure.
