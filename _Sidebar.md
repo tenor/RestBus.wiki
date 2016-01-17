@@ -12,6 +12,7 @@
    1. [[Web API ASP.Net hosted ]]
    1. [[ServiceStack Self hosted ]]
    1. [[ASP.Net hosted ServiceStack ]]
+   1. [[Calling a service]]
    1. [[Queueing Messages]] (SendOnly as well)
    1. [[Sticky Messaging]]
    1. [[High Performance]] (Horizontal scaling)
