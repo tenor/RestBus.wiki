@@ -29,7 +29,7 @@ You can certainly build those features in your application to meet your needs.
 
 ### High Performance
 
-The convenience of calling your service endpoints over a messaging layer should not require that you sacrifice performance.  
+The convenience of calling your service endpoints over a messaging layer should not require that performance is sacrificed.  
 RestBus uses a variety of high performance techniques and [compares very favorably among other messaging libraries](../../../RestBus.Benchmarks).
 
 ### Messaging Ecosystem
