@@ -16,7 +16,7 @@ Some benefits of having service endpoints in a web framework are:
 RestBus aims to make <a href="https://en.wikipedia.org/wiki/Message-oriented_middleware" target="_blank">Message Oriented Middleware</a> extremely easy to use in the most common scenarios.  
 If you can develop web applications with Web API, ServiceStack or ASP.Net 5 and you are comfortable with <a href="https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx" target="_blank">.Net's HttpClient</a>, then you can call your endpoints over RabbitMQ.
 
-There's nothing more to do or configure.
+Your RabbitMQ installation does not need any configuration. RestBus will automatically create queues and exchanges as needed. 
 
 ### Unobtrusive
 
@@ -38,4 +38,4 @@ A long term goal of RestBus is to foster a service oriented, messaging ecosystem
 
 As an example, once Azure Service Bus is implemented (on the [Roadmap](../roadmap)), then you can switch your ASP.Net 5, Web API or ServiceStack service calls from RabbitMQ to Azure Service Bus and back, with relative ease and without modifying your services.
 
-Similarly, once <a href="http://nancyfx.org/" target="_blank">Nancy framework</a> is supported (also on the [Roadmap](../roadmap)), you'd be able to call it from any supported broker.
+Similarly, once <a href="http://nancyfx.org/" target="_blank">Nancy framework</a> is supported (also on the [Roadmap](../roadmap)), you'll be able to call it from any supported broker.
