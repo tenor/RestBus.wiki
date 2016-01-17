@@ -3,7 +3,7 @@
 1. [[Why do I need this?]]
 1. [[How it works]] (Horizontal scaling)
 
-[[Using RabbitMQ]]
+**[[Using RabbitMQ]]**
 - [[What is a message mapper?]]
 - [[Creating a RabbitMQ callable ASP.Net 5 Service]]
 - [[ASP.Net 5 Standalone service]]
