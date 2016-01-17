@@ -20,9 +20,14 @@ There's nothing more to do or configure.
 
 ### Unobtrusive
 
-You know your service requirements and environment better than anyone else, so RestBus does not dictate how it should be used. There are no mandatory interfaces or serialization formats to follow. In fact serialization is completely optional.
+You know your service requirements and environment better than anyone else, so RestBus does not dictate how it should be used. There are no mandatory interfaces or serialization formats to follow. In fact serialization is completely optional.  
 Unlike most other messaging libraries, RestBus is not even interested in the datatype of your messages.
 You can send strings or binary objects to your service endpoint and RestBus is happy to transport them.
 
 RestBus aims to be more like a library and less like a framework and is primarily concerned with providing a resilient, high performance, messaging layer. There are no higher level features like encryption, <a href="https://en.wikipedia.org/wiki/Long-running_transaction" target="_blank">sagas</a> or scheduling.  
 You can certainly build those features in your application to meet your needs.
+
+### High Performance
+
+The convenience of calling your service endpoints over a messaging layer should not require that you sacrifice performance.  
+RestBus uses a variety of high performance techniques and [compares very favorably among other messaging libraries](../../../RestBus.Benchmarks).
