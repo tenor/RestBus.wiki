@@ -10,7 +10,7 @@ You don't waste time configuring your message broker or orchestrating a messagin
 Some benefits of having service endpoints in a web framework are:
 * You can easily adhere to web service architectural styles such as <a href="https://en.wikipedia.org/wiki/Representational_state_transfer" target="_blank">REST</a>.
 * You can still consume your endpoints over HTTP or you can turn off the HTTP interface if you desire.
-* You do not need to re-invent service constructs that already exist in HTTP, such as HTTP headers or verbs.
+* You don't need to re-invent service constructs that already exist in HTTP, such as HTTP headers or verbs.
 * You can plug in the bells and whistles provided by your web framework such as authentication, razor views, session, middleware, routing etc.
 
  
