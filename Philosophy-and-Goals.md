@@ -36,6 +36,6 @@ RestBus uses a variety of high performance techniques and [compares very favorab
 
 A long term goal of RestBus is to foster a service oriented, messaging ecosystem, where you don't worry about what message broker to use.  
 
-As an example, once Azure Service Bus is implemented (on the [Roadmap](../roadmap)), then you can switch your ASP.Net 5, Web API or ServiceStack service calls from RabbitMQ to Azure Service Bus and back, with relative ease and without modifying your services.
+As an example, once Azure Service Bus is implemented (on the [Roadmap](roadmap)), then you can switch your ASP.Net 5, Web API or ServiceStack service calls from RabbitMQ to Azure Service Bus and back, with relative ease and without modifying your services.
 
-Similarly, once <a href="http://nancyfx.org/" target="_blank">Nancy framework</a> is supported (also on the [Roadmap](../roadmap)), you'll be able to call it from any supported broker.
+Similarly, once <a href="http://nancyfx.org/" target="_blank">Nancy framework</a> is supported (also on the [Roadmap](roadmap)), you'll be able to call it from any supported broker.
