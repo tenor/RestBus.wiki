@@ -4,8 +4,8 @@ To create a RabbitMQ callable Web API service:
 
 - Install the RestBus.RabbitMQ and RestBus.WebAPI NuGet packages.  
 ```
-PM> Install-Package RestBus.RabbitMQ -Pre
-PM> Install-Package RestBus.WebAPI -Pre
+PM> Install-Package RestBus.RabbitMQ
+PM> Install-Package RestBus.WebAPI
 ```
 
 - Add code in the `Application_Start` method of the Global.asax file that starts the RestBus host.
