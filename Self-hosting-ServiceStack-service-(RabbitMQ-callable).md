@@ -1,4 +1,4 @@
-Calling a self hosted service stack service through RabbitMQ using the RestBus library is easy.
+Calling a self hosted service stack service through RabbitMQ using RestBus is easy.
 
 Create a new Console Application, which will serve as the service and install the RestBus.RabbitMQ and RestBus.ServiceStack NuGet packages.
 
