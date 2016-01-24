@@ -17,7 +17,7 @@ For a working example, see the <a href='https://github.com/tenor/RestBus.Example
 * Save the project.
 
 
-## Upgrade dnvm and install version 1.0.0-rc2-16357 of the runtime.
+## Upgrade dnvm and install a specific version of the runtime.
 In a **Developer Command Prompt**, run the following commands:
 
     dnvm update-self  (You may be able to proceed to the next command if this fails)
