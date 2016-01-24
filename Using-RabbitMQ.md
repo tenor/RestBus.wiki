@@ -1,6 +1,7 @@
 Follow the following steps to use RabbitMQ with RestBus:
 
 * Create a Service:
+  * [[ASP.NET Core service (RabbitMQ callable)]]
   * [[Web API service (RabbitMQ callable)]]
   * [[Self hosting Web API service (RabbitMQ callable)]]
   * [[Self hosting ServiceStack service (RabbitMQ callable)]]
