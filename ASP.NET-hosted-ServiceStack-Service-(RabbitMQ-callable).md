@@ -4,8 +4,8 @@ To create a RabbitMQ callable ServiceStack service hosted on IIS (ASP.NET Webfor
 
 - Install the RestBus.RabbitMQ and RestBus.ServiceStack NuGet packages.  
 ```
-PM> Install-Package RestBus.RabbitMQ -Pre
-PM> Install-Package RestBus.ServiceStack -Pre
+PM> Install-Package RestBus.RabbitMQ
+PM> Install-Package RestBus.ServiceStack
 ```
 
 - Add code in the `Application_Start` method of the Global.asax file that starts the RestBus host.
