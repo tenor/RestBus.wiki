@@ -4,7 +4,7 @@ You can install ASP.NET Core from <a href='http://get.asp.net' target='blank'>ge
 
 For a working example, see the <a href='https://github.com/tenor/RestBus.Examples/tree/master/src/RabbitMQ/AspNetCore/AspNetCore_Example' target='_blank'>ASP.Net Core example</a> in the <a href='https://github.com/tenor/RestBus.Examples' target='_blank'>RestBus.Examples</a> repo.
 
-## Create and Configure a new ASP.Net Core Application
+## Create and Configure a new Application
 
 * Create a new ASP.Net Application. *(Select the Web API ASP.NET 5 template)*
 * In the **global.json** file: Set `version` to `1.0.0-rc2-16357`
