@@ -84,4 +84,4 @@ This code example is a modification of the <a href='https://github.com/ServiceSt
 ```
 
 ### Make a request to the service ###
-See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-RabbitMQ-RestBus-Service' target='_blank'>Calling a RabbitMQ RestBus Service</a>
+See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-Service-Endpoint-(via-RabbitMQ)' target='_blank'>Calling a RabbitMQ RestBus Service</a>
