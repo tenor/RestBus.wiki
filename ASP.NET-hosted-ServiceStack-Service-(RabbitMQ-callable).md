@@ -31,4 +31,4 @@ if (restbusHost != null)
 
 Complete <a href='https://github.com/tenor/RestBus.Examples/tree/master/src/RabbitMQ/ServiceStack/ServiceStack_AspNet_WebForms_Example'>ASP.NET Webforms</a> and <a href='https://github.com/tenor/RestBus.Examples/tree/master/src/RabbitMQ/ServiceStack/ServiceStack_AspNet_Mvc4_Example'>ASP.NET MVC 4</a> examples are available in the <a href='https://github.com/tenor/RestBus.Examples'>RestBus.Examples</a> repo.
 
-To call this service from a client, see <a href='https://github.com/tenor/RestBus/wiki/Calling-a-RabbitMQ-RestBus-Service' target='_blank'>Calling a RabbitMQ RestBus Service</a>
+To call this service from a client, see <a href='https://github.com/tenor/RestBus/wiki/Calling-a-Service-Endpoint-(via-RabbitMQ)' target='_blank'>Calling a RabbitMQ RestBus Service</a>
