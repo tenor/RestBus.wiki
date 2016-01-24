@@ -2,7 +2,7 @@ RestBus lets you consume your ASP.Net 5, Web API and ServiceStack service endpoi
 
 To get started:
 
-* [Install RabbitMQ](https://www.rabbitmq.com/download.html) if you don't have access to an installation. Alternatively, you can sign up for a cloud hosted RabbitMQ service such as <a href='https://www.cloudamqp.com/'>CloudAMQP</a>.
+* [Install RabbitMQ](https://www.rabbitmq.com/download.html) if you don't have access to an installation. Alternatively, you can sign up for a cloud hosted RabbitMQ service such as <a href='https://www.cloudamqp.com/' target='blank'>CloudAMQP</a>.
 
 * Develop your service using any of the following web frameworks:
 
