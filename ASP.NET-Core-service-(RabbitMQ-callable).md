@@ -32,7 +32,7 @@ In a Developer Command Prompt, change directory to the path containing the proje
     dnu restore -s https://www.nuget.org/api/v2/ -s https://www.myget.org/F/aspnetvnext/api/v2/
 ## Modify Startup.cs to run the RestBus host
 
-Add the following code to the COnfigure method in Startup.cs
+Add the following code to the `Configure` method in Startup.cs
 
 ```csharp
 // Create RestBus Subscriber
