@@ -19,7 +19,7 @@ This code example is a modification of the <a href='http://www.asp.net/web-api/o
 using Microsoft.Owin.Hosting;
 using Owin;
 using RestBus.RabbitMQ;
-using RestBus.RabbitMQ.Subscriber;
+using RestBus.RabbitMQ.Subscription;
 using RestBus.WebApi;
 using System;
 using System.Collections.Generic;
