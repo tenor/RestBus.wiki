@@ -4,7 +4,7 @@
 - [x] RabbitMQ persistent messaging/queues
 - [ ] Unit tests
 - [ ] RabbitMQ publisher confirms
-- [ ] Multi-server connections for RabbitMQ
+- [ ] Multi-server connections (Poor man's cluster) for RabbitMQ
 - [ ] Topics/Headers/Fanout/Direct "fanout" exchanges for RabbitMQ
 - [ ] Cancellation token support
 - [ ] Logging
