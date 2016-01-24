@@ -6,7 +6,7 @@ Alternatively, use one of the convenience extension methods defined on the `Rest
 
 - Create a new Console Application and install the RestBus.RabbitMQ NuGet package.
 ```
-PM> Install-Package RestBus.RabbitMQ -Pre
+PM> Install-Package RestBus.RabbitMQ
 ```
 
 - Call the target service with the following code example
