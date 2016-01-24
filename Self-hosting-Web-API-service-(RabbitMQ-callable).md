@@ -4,8 +4,8 @@ Create a new Console application, which will serve as the service and install th
 
 ```
 PM> Install-Package Microsoft.AspNet.WebApi.OwinSelfHost
-PM> Install-Package RestBus.RabbitMQ -Pre
-PM> Install-Package RestBus.WebApi -Pre
+PM> Install-Package RestBus.RabbitMQ
+PM> Install-Package RestBus.WebApi
 ```
 
 ### Create the Web API self hosting service and add RestBus hosting code
