@@ -12,9 +12,9 @@
   - [ServiceStack self-hosted service](Self-hosting-ServiceStack-service-(RabbitMQ-callable))
   - [ASP.NET hosted ServiceStack service](ASP.NET-hosted-ServiceStack-Service-(RabbitMQ-callable))
 - [Calling a service endpoint](Calling-a-Service-Endpoint-(via-RabbitMQ))
-- [[Messaging Options]]
-- [[Queueing Messages]] (SendOnly as well)
-- [[Sticky Messaging]]
-- [[Client Settings]]
-- [[Subscriber Settings]]
+- [[Messaging options]]
+- [[Queueing messages]] (SendOnly as well)
+- [[Sticky messaging]]
+- [[Client settings]]
+- [[Subscriber settings]]
 - [[High Performance]] (Horizontal scaling)
