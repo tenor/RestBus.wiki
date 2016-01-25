@@ -17,10 +17,10 @@ class MyMessageMapper : BasicMessageMapper
     {
     }
 
-    public override ExchangeConfiguration GetExchangeConfig()
+    public override MessagingConfiguration GetMessagingConfig()
     {
         var connectionInfos = base.amqpHostUris.Select(u => new AmqpConnectionInfo { Uri = u, FriendlyName = base.StripUserInfoAndQuery(u) }).ToArray();
-        return new ExchangeConfiguration(connectionInfos)
+        return new MessagingConfiguration(connectionInfos)
         {
             MessageExpectsReply = (m) => { 
                 if(m.RequestUri.PathAndQuery.Contains("/log/"))
