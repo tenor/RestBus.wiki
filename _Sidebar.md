@@ -1,6 +1,6 @@
 1. [[Getting Started]]
 1. [[Philosophy and Goals]]
-1. [[Why do I need this?]]
+1. [[Why RestBus?]]
 1. [[How it works]] (Horizontal scaling)
 
 **[[Using RabbitMQ]]**
