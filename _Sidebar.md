@@ -1,7 +1,7 @@
 1. [[Getting Started]]
 1. [[Philosophy and Goals]]
 1. [[Why RestBus?]]
-1. [[How it works]] (Horizontal scaling)
+1. [[How it works]]
 
 **[[Using RabbitMQ]]**
 - [[What is a message mapper?]]
