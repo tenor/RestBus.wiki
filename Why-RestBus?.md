@@ -17,7 +17,7 @@ This comes with many advantages:
 
 ### Still not convinced? ###
 
-The messaging architectural style championed by RestBus was envisioned by John O'Hara, the originator of the Advanced Message Queueing Protocol(AMQP) in a 2007 ACM Queue Article *"[Toward a Commodity Enterprise Middleware](https://web.archive.org/web/20150907182127/https://queue.acm.org/detail.cfm?id=1255424)"*.
+The messaging architectural style championed by RestBus was envisioned by John O'Hara, the originator of the Advanced Message Queueing Protocol(AMQP) in a 2007 ACM Queue Article *"<a href='https://web.archive.org/web/20150907182127/https://queue.acm.org/detail.cfm?id=1255424'>Toward a Commodity Enterprise Middleware</a>"*.
 
 The key excerpt is:
 
