@@ -8,9 +8,9 @@
 - [ASP.NET Core service](ASP.NET-Core-service-(RabbitMQ-callable))
 - [Web API service](Web-API-service-(RabbitMQ-callable))
 - [Web API self-hosted service](Self-hosting-Web-API-service-(RabbitMQ-callable))
-- [[ServiceStack Self hosted ]]
-- [[ASP.Net hosted ServiceStack ]]
-- [[Calling a service]]
+- [ServiceStack Self-hosted service](Self-hosting-ServiceStack-service-(RabbitMQ-callable))
+- [ASP.NET hosted ServiceStack service](ASP.NET-hosted-ServiceStack-Service-(RabbitMQ-callable))
+- [Calling a service endpoint](Calling-a-Service-Endpoint-(via-RabbitMQ))
 - [[Queueing Messages]] (SendOnly as well)
 - [[Sticky Messaging]]
 - [[High Performance]] (Horizontal scaling)
