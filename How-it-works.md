@@ -9,7 +9,7 @@ A client places a message in HTTP format on the work queue and any instance of t
 
 Once the message has been processed, the subscriber places the response on an exclusive queue the client listens to for replies.  
 The subscriber adds an **X-RestBus-Subscriber-Id** header containing the name of an exclusive queue the subscriber listens to.
-If the client wishes to talk directly to the subscriber that processed that message, it can place a message on that queue.
+If the client wishes to talk directly to the subscriber that processed the message, it can place a message on that queue.
 
 As shown in the diagram, publisher (Client) C is able to send messages directly to subscriber (Service) instance 3. 
 
