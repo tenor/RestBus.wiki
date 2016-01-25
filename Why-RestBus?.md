@@ -13,7 +13,7 @@ This comes with many advantages:
 * Use solutions from the HTTP world for well known service problems, such as versioning or batching. 
 * Developers do not need to learn a new framework to write message driven services. 
 * Migrate all your existing service endpoints to a message driven architecture with a few lines of code.  
-* Scaling your service endpoints horizontally is as easy as launching a new instance of the service.  
+* Scaling your service horizontally is as easy as launching a new instance of the service.  
 
 ### Still not convinced? ###
 
