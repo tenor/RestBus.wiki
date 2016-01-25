@@ -109,7 +109,7 @@ public class ValuesController : ApiController
 }
 ```
 
-A working example of a self hosted Web API service is in the <a href='https://github.com/tenor/RestBus/tree/master/src' target='blank'>Examples</a> project.
+A working example of a self hosted Web API service is in the <a href='https://github.com/tenor/RestBus/tree/master/src/Examples' target='blank'>Examples</a> project.
 
 ### Make a request to the service ###
 See <a href='https://github.com/tenor/RestBus/wiki/Calling-a-Service-Endpoint-(via-RabbitMQ)' target='_blank'>Calling a Service EndPoint</a>
