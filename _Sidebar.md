@@ -4,7 +4,7 @@
 1. [[How it works]]
 
 **[[Using RabbitMQ]]**
-- [[What is a message mapper?]]
+- [[What is a Message mapper?]]
 - [[Creating a RabbitMQ callable ASP.Net 5 Service]]
 - [[ASP.Net 5 Standalone service]]
 - [[Web API Self Hosting]]
