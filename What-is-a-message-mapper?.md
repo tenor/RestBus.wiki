@@ -1,7 +1,7 @@
 A message mapper is a class that implements the `IMessageMapper` interface. It instructs the RestBus client *where* to route a message to.  
 A message mapper also provides an instance of a `MessagingConfiguration` class which instructs the client *how* to process the message.
 
-A `BasicMessageMapper` class is provided in the library. It maps messages to the service work queue and provides a `MessagingConfiguration` that sends transient RPC-style messages.
+A `BasicMessageMapper` class is provided in the library. It maps messages to the service work queue and provides a `MessagingConfiguration` that sends transient, expiring, RPC-style messages.
 
 Custom message mappers are useful if you wish to tweak the default messaging behavior.
 You can create all sorts of message mappers, including [send-only message mappers](https://github.com/tenor/RestBus.Benchmarks/blob/master/src/Benchmarks/RabbitMQ/RestBus/RestBusTestClient/RestBusTestClient/SendOnlyMessageMapper.cs) or message mappers that [only queue persistent messages in a durable queue](https://github.com/tenor/RestBus/blob/1c3d50a9b1ce4688ceaaf0532d68b0f60b5c98db/src/Examples/QueueingMessageMapper.cs).
