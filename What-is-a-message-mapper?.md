@@ -54,7 +54,7 @@ var res = await client.PostAsJsonAsync("api/example/", msg, new RequestOptions {
 You can then inspect the `Tag` property in the message mapper like this:
 
 ```csharp
-MessageExpires = (m) => {
+MessageExpectsReply = (m) => {
     var requestOptions = GetRequestOptions(m);
     if(requestOptions != null)
     {
