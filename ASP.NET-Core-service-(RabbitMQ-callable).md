@@ -10,7 +10,7 @@ For a working example, see the <a href='https://github.com/tenor/RestBus.Example
 * In the **global.json** file: Set `version` to `1.0.0-rc2-16357`
 * Depending on your setup, you might need to add a **hosting.json** file.
 * Modify the the **project.json** file:
-  * In the dependencies section, add `"RestBus.AspNet": "0.6.2-rc1"` and `"RestBus.RabbitMQ" : "0.6.8"`.
+  * In the dependencies section, add `"RestBus.AspNet": "0.6.2-rc2"` and `"RestBus.RabbitMQ" : "0.6.9"`.
   * Set the value of all other dependencies to `"1.0.0-rc2-*"`, except `Microsoft.AspNet.Mvc` which should be set to `"6.0.0-rc2-*"`.
   * In the frameworks section, and add only `dnx452`. *(dnxcore50 will be supported once the RabbitMQ library becomes portable)*.
   * In the commands section, set the value for `web` to the application's assembly name.
