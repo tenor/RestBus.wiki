@@ -17,19 +17,21 @@ class MyMessageMapper : BasicMessageMapper
     {
     }
 
-    public override MessagingConfiguration GetMessagingConfig()
+    public override MessagingConfiguration MessagingConfig
     {
-        var connectionInfos = base.amqpHostUris.Select(u => new AmqpConnectionInfo { Uri = u, FriendlyName = base.StripUserInfoAndQuery(u) }).ToArray();
-        return new MessagingConfiguration(connectionInfos)
+        get
         {
-            MessageExpectsReply = (m) => { 
-                if(m.RequestUri.PathAndQuery.Contains("/log/"))
-                {
-                    return false; //Log Messages are not replied to
-                }
-                return true;
-            } 
-        };
+            return new MessagingConfiguration
+            {
+                MessageExpectsReply = (m) => { 
+                    if(m.RequestUri.PathAndQuery.Contains("/log/"))
+                    {
+                        return false; //Log Messages are not replied to
+                    }
+                    return true;
+                } 
+            };
+        }
     }
 }
 
@@ -49,7 +51,7 @@ var res = await client.PostAsJsonAsync("api/example/", msg, new RequestOptions {
 
 ```
 
-You can then inspect the `Tag` property in the message mapper like so:
+You can then inspect the `Tag` property in the message mapper like this:
 
 ```csharp
 MessageExpires = (m) => {
