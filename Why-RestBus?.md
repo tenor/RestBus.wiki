@@ -3,7 +3,7 @@ RestBus lets you easily send messages asynchronously or queue items using Rabbit
 Other messaging libraries make you define endpoints as methods that must follow a certain structure and can only respond to a predefined data transfer object. This forces the programmer to develop *against* the messaging library. Things have to be done the way the messaging library prescribes; potentially altering your application's design.
 
 With RestBus, your endpoints are regular web service endpoints in a choice of frameworks (ServiceStack, Web API and ASP.Net Core).  
-You design your service like any other web service and call them via RabbitMQ. The message is routed from the RabbitMQ server directly into your service, without hitting the HTTP transport at all.
+You design your service like any other web service and call them via RabbitMQ. The message is routed from the RabbitMQ server directly into your service, without hitting the HTTP transport.
 
 This comes with many advantages:
 
