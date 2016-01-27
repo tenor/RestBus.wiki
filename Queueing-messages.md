@@ -1,0 +1,3 @@
+You can queue messages by creating a [message mapper](https://github.com/tenor/RestBus/wiki/What-is-a-message-mapper%3F) that queues items instead of using the default RPC semantics.
+
+Here's an example of a [queuing message mapper](https://github.com/tenor/RestBus/blob/master/src/Examples/QueueingMessageMapper.cs) from the [Examples](https://github.com/tenor/RestBus/blob/master/src/Examples/) project.
