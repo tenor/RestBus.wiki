@@ -4,6 +4,9 @@ For best results, use one client per service throughout your application and dis
 RestBus clients are thread-safe and so can be used silmultaneously in different threads.
 
 **Do you want even higher throughput?**
+***
+
+* If your service takes a considerable amount of time to process a message, you can launch a new instance of the service to increase the rate of message consumption and possibly increase the message processing speed significantly, depending on the nature of the processing involved.
 
 ***
 
