@@ -2,7 +2,7 @@ RestBus is:
 
 ### Service Oriented
 
-Not in the <a href="https://en.wikipedia.org/wiki/Service-oriented_architecture" target="_blank">SOA</a> sense (although that is encouraged), but in the sense that you _focus completely_ on developing and using your service endpoints, in your favorite web framework.  
+Not in the <a href="https://en.wikipedia.org/wiki/Service-oriented_architecture" target="_blank">SOA</a> sense (although that is encouraged), but in the sense that you _focus_ on developing and using your service endpoints, in your favorite web framework.  
 You don't waste time configuring your message broker or orchestrating a messaging platform.
 
 Some benefits of having service endpoints in a web framework are:
