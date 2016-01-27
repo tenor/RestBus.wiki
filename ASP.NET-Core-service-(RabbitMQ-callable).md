@@ -1,6 +1,6 @@
 ASP.Net Core (formerly known as ASP.NET 5) has not yet been released.
 However, you can use RestBus with the pre-release rc2 bits today.  
-You can install ASP.NET Core from <a href='http://get.asp.net' target='blank'>get.asp.net</a> if you don't have it already.
+You can install ASP.NET Core from <a href='http://get.asp.net' target='blank'>get.asp.net</a> if you don't have it installed.
 
 For a working example, see the <a href='https://github.com/tenor/RestBus.Examples/tree/master/src/RabbitMQ/AspNetCore/AspNetCore_Example' target='_blank'>ASP.Net Core example</a> in the <a href='https://github.com/tenor/RestBus.Examples' target='_blank'>RestBus.Examples</a> repo.
 
