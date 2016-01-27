@@ -1,4 +1,4 @@
-RestBus follows the conventional <a href='http://www.rabbitmq.com/tutorials/tutorial-six-dotnet.html'>RPC messaging style</a> as shown below:
+RestBus follows the conventional <a href='http://www.rabbitmq.com/tutorials/tutorial-six-dotnet.html' target='_blank'>RPC messaging style</a> as shown below:
 
 [[images/how_restbus_works.png]]
 
