@@ -7,7 +7,7 @@ You design your service like any other web service and call them via RabbitMQ. T
 
 This comes with many advantages:
 
-* Design and develop your service without worrying about the messaging interface.
+* Design and develop your services without worrying about the messaging interface.
 * Easy to design and develop message driven RESTful services.  
 * Use features available in your favorite web framework like routing, middleware, logging etc.
 * Take advantage of solutions from the HTTP world for well known service problems, such as versioning or batching. 
