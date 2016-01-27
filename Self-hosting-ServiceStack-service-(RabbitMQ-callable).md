@@ -1,4 +1,4 @@
-Using a self hosted service stack service with RestBus is straightforward.
+Using RestBus with a self hosted service stack service is straightforward.
 
 Create a new Console Application, which will serve as the service and install the RestBus.RabbitMQ and RestBus.ServiceStack NuGet packages.
 
