@@ -25,7 +25,7 @@ Unlike most other messaging libraries, RestBus is not even interested in the dat
 You can send strings or binary objects to your service endpoint and RestBus is happy to transport them.
 
 RestBus aims to be more like a library and less like a framework and is primarily concerned with providing a resilient, high performance, messaging layer. There are no higher level features like encryption, <a href="https://en.wikipedia.org/wiki/Long-running_transaction" target="_blank">sagas</a> or scheduling.  
-You can certainly build those features to meet your needs.
+RestBus is lightweight and unopinionated.
 
 ### High Performance
 
