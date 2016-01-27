@@ -9,7 +9,7 @@ Alternatively, use one of the convenience extension methods defined on the `Rest
 PM> Install-Package RestBus.RabbitMQ
 ```
 
-- Call the target service with the following code example
+- Call the target service with the following code example.
 ```csharp
 	using RestBus.Client;
 	using RestBus.RabbitMQ;
