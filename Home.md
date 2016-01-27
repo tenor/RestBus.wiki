@@ -15,10 +15,10 @@
   - [ASP.NET hosted ServiceStack service](ASP.NET-hosted-ServiceStack-Service-(RabbitMQ-callable))
 - [Calling a service endpoint](Calling-a-Service-Endpoint-(via-RabbitMQ))
 - [[Messaging options]]
-- [[Queueing messages]] (SendOnly as well)
+- [[Queueing messages]]
 - [[Sticky messaging]]
 - [[Client settings]]
 - [[Subscriber settings]]
-- [[High Performance]] (Horizontal scaling)  
+- [[High Performance]]  
 
 [[Roadmap]]
