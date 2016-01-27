@@ -17,6 +17,6 @@
 - [[Sticky messaging]]
 - [[Client settings]]
 - [[Subscriber settings]]
-- [[High Performance]] (Horizontal scaling)  
+- [[High Performance]] 
 
 [[Roadmap]]
