@@ -22,7 +22,7 @@ NOTE: This property is not yet supported. Only one service per client is current
 
 **Timeout**: This controls the amount of time the client will wait for a response.  
 Set it to `Timeout.Zero` to indicate that the message is a one way message, and no response is expected.  
-Set it to `System.Threading.Timeout.InfiniteTimeSpan` to indicate that the client should wait forever until a response is received.
+Set it to `System.Threading.Timeout.InfiniteTimeSpan` to indicate that the client should wait indefinitely until a response is received.
 
 
 
